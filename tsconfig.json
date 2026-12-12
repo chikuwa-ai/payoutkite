@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "paths": { "@cairnkit/payoutkite-core": ["./packages/core/src/index.ts"] }
+  },
+  "include": ["packages/**/*.ts"],
+  "exclude": ["**/dist", "**/node_modules"]
+}

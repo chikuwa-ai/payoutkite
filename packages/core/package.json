@@ -1,0 +1,10 @@
+{
+  "name": "@cairnkit/payoutkite-core",
+  "version": "1.0.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist"],
+  "scripts": { "build": "tsc -p tsconfig.json" },
+  "dependencies": { "zod": "^4.6.7" }
+}

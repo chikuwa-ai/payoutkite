@@ -1,0 +1,22 @@
+{
+  "name": "payoutkite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "workspaces": ["packages/core", "packages/cli"],
+  "scripts": {
+    "build": "npm run build -w @cairnkit/payoutkite-core && npm run build -w @cairnkithq/payoutkite-cli",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
